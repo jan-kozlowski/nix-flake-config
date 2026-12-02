@@ -25,6 +25,9 @@ let
   ];
 
   nonEssentialPackages = with pkgs; [
+    # morrowind
+    unstable-pkgs.openmw
+
     octaveFull
     appimage-run
     libreoffice
