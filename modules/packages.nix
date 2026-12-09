@@ -57,6 +57,7 @@ let
     rustup
 
     # language servers
+    docker-language-server
     lua-language-server
     nixd
     nil
