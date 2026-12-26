@@ -16,7 +16,6 @@ let
     kitty
     # file manager
     inputs.hyprfm.packages."${pkgs.stdenv.hostPlatform.system}".default
-    gvfs
     # browser
     inputs.zen-browser.packages."${pkgs.stdenv.hostPlatform.system}".default
     # desktop shell
@@ -25,6 +24,8 @@ let
   ];
 
   nonEssentialPackages = with pkgs; [
+    (python3.withPackages (ps: [ ps.pillow ]))
+
     # morrowind
     unstable-pkgs.openmw
 
@@ -44,11 +45,12 @@ let
 
   developmentPackages = with pkgs; [
     git
-    gh
     lazygit
     gnumake
     gcc
     clang
+    nodejs
+    prettier
 
     unstable-pkgs.mdbook
     unstable-pkgs.mdbook-mermaid
