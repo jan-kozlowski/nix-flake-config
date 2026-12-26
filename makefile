@@ -1,7 +1,7 @@
 .PHONY: rebuild test
 
 test:
-	sudo nixos-rebuild test --flake .
+	nixos-rebuild test --flake . --sudo
 
 switch:
-	sudo nixos-rebuild switch --flake .
+	nixos-rebuild switch --flake . --sudo

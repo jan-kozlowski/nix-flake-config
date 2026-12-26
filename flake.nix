@@ -11,7 +11,6 @@
   outputs =
     {
       nixpkgs,
-      home-manager,
       ...
     }@inputs:
     let
@@ -23,7 +22,7 @@
             ./hosts/${hostName}
             ./modules/configuration.nix
             ./modules/desktop.nix
-            ./modules/packages.nix
+            ./modules/development.nix
           ]
           ++ extraModules;
         };
