@@ -38,6 +38,8 @@
       enable = true;
       enableBashIntegration = true;
     };
+    nix-ld.enable = true;
+    direnv.enable = true;
   };
   virtualisation.docker.enable = true;
 }
